@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=VaultMount
+Comment=Encrypted folder that locks itself
+Exec=vaultmount-gui
+Icon=changes-prevent-symbolic
+Categories=Utility;Security;
